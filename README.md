@@ -27,4 +27,4 @@ The knob guides are intended to provide you visual references for the knob's cir
 
 The drill guides eliminate a lot of the head-scratching at the drill press.  Use a center punch on the + in the middle of each drill hole. Each guide should have the bit size burned into the tape, which eliminates the "crap, what size is that hole again??" moments at the drill press.
 
-The artwork layer can be applied in a couple of different ways.  I'm experimenting with infilled powder coating, but you can just as easily use the layer for dye sublimation printing, waterslide decals, Cermark spray, or UV printing.  
+The artwork layer can be applied in a couple of different ways.  I'm experimenting with infilled powder coating, but you can just as easily use the layer for dye sublimation printing, screen printing, waterslide decals, or Cermark spray.  
