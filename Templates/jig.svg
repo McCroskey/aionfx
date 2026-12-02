@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="10in"
+   height="10in"
+   viewBox="0 0 254 254"
+   version="1.1"
+   id="svg886"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   sodipodi:docname="jig.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview888"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="false"
+     inkscape:zoom="0.64693624"
+     inkscape:cx="455.99548"
+     inkscape:cy="334.65431"
+     inkscape:window-width="1920"
+     inkscape:window-height="1011"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs883" />
+  <g
+     inkscape:label="Border"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       id="rect1061"
+       style="fill:none;stroke:#000000;stroke-width:0.128"
+       inkscape:label="Border"
+       d="M 12.7,12.7 H 241.30001 V 241.30001 H 12.7 Z" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.094003;stroke-dasharray:none;stroke-opacity:1"
+       id="rect1480"
+       width="12.605996"
+       height="152.306"
+       x="25.447002"
+       y="50.847" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.126143;stroke-dasharray:none;stroke-opacity:1"
+       id="rect1483"
+       width="152.27385"
+       height="12.573857"
+       x="50.863071"
+       y="25.463072" />
+    <text
+       xml:space="preserve"
+       style="font-size:8.46667px;font-family:Michroma;-inkscape-font-specification:Michroma;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.128;stroke-dasharray:none;stroke-opacity:1"
+       x="54.106644"
+       y="226.93861"
+       id="text1539"><tspan
+         sodipodi:role="line"
+         id="tspan1537"
+         style="font-size:8.46667px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.128"
+         x="54.106644"
+         y="226.93861">Marking Jig</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:4.93889px;font-family:Michroma;-inkscape-font-specification:Michroma;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.128;stroke-dasharray:none;stroke-opacity:1"
+       x="106.28038"
+       y="233.71712"
+       id="text1559"><tspan
+         sodipodi:role="line"
+         id="tspan1557"
+         style="font-size:4.93889px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.128"
+         x="106.28038"
+         y="233.71712">Align to the top left corner of the laser bed on Mongo</tspan></text>
+    <rect
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.135991;stroke-dasharray:0.543963, 0.271982;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect1561"
+       width="121.92001"
+       height="66.031006"
+       x="38.167995"
+       y="-104.19901"
+       transform="rotate(90)" />
+  </g>
+</svg>
