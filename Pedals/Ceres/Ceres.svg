@@ -1,0 +1,132 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:osb="http://www.openswatchbook.org/uri/2009/osb" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="2.6in" height="4.8in" viewBox="0 0 2.6 4.8" version="1.1" id="svg1" sodipodi:docname="Ceres.svg">
+  <sodipodi:namedview id="namedview1" pagecolor="#ffffff" bordercolor="#000000" borderopacity="0.25" inkscape:document-units="in" inkscape:current-layer="layer-drill-guides" />
+  <defs id="defs1">
+    <linearGradient id="swatch-00" osb:paint="solid" inkscape:label="Layer 00" inkscape:swatch="solid">
+      <stop offset="0" style="stop-color:#000000;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="swatch-01" osb:paint="solid" inkscape:label="Layer 01" inkscape:swatch="solid">
+      <stop offset="0" style="stop-color:#0000ff;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="swatch-02" osb:paint="solid" inkscape:label="Layer 02" inkscape:swatch="solid">
+      <stop offset="0" style="stop-color:#ff0000;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="swatch-03" osb:paint="solid" inkscape:label="Layer 03" inkscape:swatch="solid">
+      <stop offset="0" style="stop-color:#00e000;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="swatch-04" osb:paint="solid" inkscape:label="Layer 04" inkscape:swatch="solid">
+      <stop offset="0" style="stop-color:#d0d000;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="swatch-05" osb:paint="solid" inkscape:label="Layer 05" inkscape:swatch="solid">
+      <stop offset="0" style="stop-color:#ff8000;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="swatch-06" osb:paint="solid" inkscape:label="Layer 06" inkscape:swatch="solid">
+      <stop offset="0" style="stop-color:#00e0e0;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="swatch-07" osb:paint="solid" inkscape:label="Layer 07" inkscape:swatch="solid">
+      <stop offset="0" style="stop-color:#ff00ff;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="swatch-08" osb:paint="solid" inkscape:label="Layer 08" inkscape:swatch="solid">
+      <stop offset="0" style="stop-color:#b4b4b4;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="swatch-09" osb:paint="solid" inkscape:label="Layer 09" inkscape:swatch="solid">
+      <stop offset="0" style="stop-color:#0000a0;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="swatch-10" osb:paint="solid" inkscape:label="Layer 10" inkscape:swatch="solid">
+      <stop offset="0" style="stop-color:#a00000;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="swatch-11" osb:paint="solid" inkscape:label="Layer 11" inkscape:swatch="solid">
+      <stop offset="0" style="stop-color:#00a000;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="swatch-12" osb:paint="solid" inkscape:label="Layer 12" inkscape:swatch="solid">
+      <stop offset="0" style="stop-color:#a0a000;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="swatch-13" osb:paint="solid" inkscape:label="Layer 13" inkscape:swatch="solid">
+      <stop offset="0" style="stop-color:#c08000;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="swatch-14" osb:paint="solid" inkscape:label="Layer 14" inkscape:swatch="solid">
+      <stop offset="0" style="stop-color:#00a0ff;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="swatch-15" osb:paint="solid" inkscape:label="Layer 15" inkscape:swatch="solid">
+      <stop offset="0" style="stop-color:#a000a0;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="swatch-16" osb:paint="solid" inkscape:label="Layer 16" inkscape:swatch="solid">
+      <stop offset="0" style="stop-color:#808080;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="swatch-17" osb:paint="solid" inkscape:label="Layer 17" inkscape:swatch="solid">
+      <stop offset="0" style="stop-color:#7d87b9;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="swatch-18" osb:paint="solid" inkscape:label="Layer 18" inkscape:swatch="solid">
+      <stop offset="0" style="stop-color:#bb7784;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="swatch-19" osb:paint="solid" inkscape:label="Layer 19" inkscape:swatch="solid">
+      <stop offset="0" style="stop-color:#4a6fe3;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="swatch-20" osb:paint="solid" inkscape:label="Layer 20" inkscape:swatch="solid">
+      <stop offset="0" style="stop-color:#d33f6a;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="swatch-21" osb:paint="solid" inkscape:label="Layer 21" inkscape:swatch="solid">
+      <stop offset="0" style="stop-color:#8cd78c;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="swatch-22" osb:paint="solid" inkscape:label="Layer 22" inkscape:swatch="solid">
+      <stop offset="0" style="stop-color:#f0b98d;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="swatch-23" osb:paint="solid" inkscape:label="Layer 23" inkscape:swatch="solid">
+      <stop offset="0" style="stop-color:#f6c4e1;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="swatch-24" osb:paint="solid" inkscape:label="Layer 24" inkscape:swatch="solid">
+      <stop offset="0" style="stop-color:#fa9ed4;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="swatch-25" osb:paint="solid" inkscape:label="Layer 25" inkscape:swatch="solid">
+      <stop offset="0" style="stop-color:#500a78;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="swatch-26" osb:paint="solid" inkscape:label="Layer 26" inkscape:swatch="solid">
+      <stop offset="0" style="stop-color:#b45a00;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="swatch-27" osb:paint="solid" inkscape:label="Layer 27" inkscape:swatch="solid">
+      <stop offset="0" style="stop-color:#004754;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="swatch-28" osb:paint="solid" inkscape:label="Layer 28" inkscape:swatch="solid">
+      <stop offset="0" style="stop-color:#86fa88;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="swatch-29" osb:paint="solid" inkscape:label="Layer 29" inkscape:swatch="solid">
+      <stop offset="0" style="stop-color:#ffdb66;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="swatch-30" osb:paint="solid" inkscape:label="Layer T1" inkscape:swatch="solid">
+      <stop offset="0" style="stop-color:#f36926;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="swatch-31" osb:paint="solid" inkscape:label="Layer T2" inkscape:swatch="solid">
+      <stop offset="0" style="stop-color:#0c96d9;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <g id="layer-layout-guides" inkscape:groupmode="layer" inkscape:label="Layout Guides">
+    <rect id="safety-margin" inkscape:label="Safety Margin" x="0.125" y="0.125" width="2.35" height="4.55" style="fill:none;stroke:#0000ff;stroke-width:0.01;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:0.01,0.03" />
+    <path id="center-crosshair" inkscape:label="Center" d="M 1.175,2.4 H 1.425 M 1.3,2.275 V 2.525" style="fill:none;stroke:#0000ff;stroke-width:0.01;stroke-linecap:butt;stroke-linejoin:miter" />
+  </g>
+  <g id="layer-drill-guides" inkscape:groupmode="layer" inkscape:label="Drill Guides">
+    <g id="control-0" inkscape:label="Volume">
+      <circle id="control-0-hole" inkscape:label="Volume Hole" cx="0.65" cy="0.69" r="0.140625" style="fill:none;stroke:#ff0000;stroke-width:0.01;stroke-linecap:butt;stroke-linejoin:miter" />
+      <circle id="control-0-center" inkscape:label="Volume Center" cx="0.65" cy="0.69" r="0.01" style="fill:#ff0000;stroke:none" />
+    </g>
+    <g id="control-1" inkscape:label="Gain">
+      <circle id="control-1-hole" inkscape:label="Gain Hole" cx="1.95" cy="0.69" r="0.140625" style="fill:none;stroke:#ff0000;stroke-width:0.01;stroke-linecap:butt;stroke-linejoin:miter" />
+      <circle id="control-1-center" inkscape:label="Gain Center" cx="1.95" cy="0.69" r="0.01" style="fill:#ff0000;stroke:none" />
+    </g>
+    <g id="control-2" inkscape:label="Presence">
+      <circle id="control-2-hole" inkscape:label="Presence Hole" cx="0.65" cy="1.99" r="0.140625" style="fill:none;stroke:#ff0000;stroke-width:0.01;stroke-linecap:butt;stroke-linejoin:miter" />
+      <circle id="control-2-center" inkscape:label="Presence Center" cx="0.65" cy="1.99" r="0.01" style="fill:#ff0000;stroke:none" />
+    </g>
+    <g id="control-3" inkscape:label="Range">
+      <circle id="control-3-hole" inkscape:label="Range Hole" cx="1.95" cy="1.99" r="0.140625" style="fill:none;stroke:#ff0000;stroke-width:0.01;stroke-linecap:butt;stroke-linejoin:miter" />
+      <circle id="control-3-center" inkscape:label="Range Center" cx="1.95" cy="1.99" r="0.01" style="fill:#ff0000;stroke:none" />
+    </g>
+    <g id="control-4" inkscape:label="Footswitch">
+      <circle id="control-4-hole" inkscape:label="Footswitch Hole" cx="1.3" cy="3.6" r="0.234375" style="fill:none;stroke:#ff0000;stroke-width:0.01;stroke-linecap:butt;stroke-linejoin:miter" />
+      <circle id="control-4-center" inkscape:label="Footswitch Center" cx="1.3" cy="3.6" r="0.01" style="fill:#ff0000;stroke:none" />
+    </g>
+    <g id="control-5" inkscape:label="LED">
+      <circle id="control-5-hole" inkscape:label="LED Hole" cx="0.525" cy="3.6" r="0.15625" style="fill:none;stroke:#ff0000;stroke-width:0.01;stroke-linecap:butt;stroke-linejoin:miter" />
+      <circle id="control-5-center" inkscape:label="LED Center" cx="0.525" cy="3.6" r="0.01" style="fill:#ff0000;stroke:none" />
+    </g>
+  </g>
+</svg>
